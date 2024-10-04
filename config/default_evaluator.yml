@@ -1,0 +1,16 @@
+metrics:
+    - "spearman"
+    - "hitrate@1"
+    - "hitrate@2"
+    - "hitrate@3"
+    - "hitrate@4"
+    - "hitrate@5"
+    - "hitrate@6"
+    - "hitrate@7"
+    - "hitrate@8"
+    - "hitrate@9"
+    - "hitrate@10"
+prediction_metrics:
+    - "accuracy"
+    - "auroc"
+    - "log_loss"

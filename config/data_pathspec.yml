@@ -1,0 +1,48 @@
+synth_spread0.0:
+    data: "./analytic/synthetic/synth_spread0.0.csv"
+    plans: "./analytic/synthetic/synth_spread0.0_plan_embeds.csv" # an earlier version of this work included alternative treatment representations. These are retained here for backward-compatibility with the scripts, but will be removed for the final release.
+    config: "./config/datasets/synth_spread0.0.yml"
+synth_spread0.1:
+    data: "./analytic/synthetic/synth_spread0.1.csv"
+    plans: "./analytic/synthetic/synth_spread0.1_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.1.yml"
+synth_spread0.2:
+    data: "./analytic/synthetic/synth_spread0.2.csv"
+    plans: "./analytic/synthetic/synth_spread0.2_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.2.yml"
+synth_spread0.3:
+    data: "./analytic/synthetic/synth_spread0.3.csv"
+    plans: "./analytic/synthetic/synth_spread0.3_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.3.yml"
+synth_spread0.4:
+    data: "./analytic/synthetic/synth_spread0.4.csv"
+    plans: "./analytic/synthetic/synth_spread0.4_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.4.yml"
+synth_spread0.5:
+    data: "./analytic/synthetic/synth_spread0.5.csv"
+    plans: "./analytic/synthetic/synth_spread0.5_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.5.yml"
+synth_spread0.6:
+    data: "./analytic/synthetic/synth_spread0.6.csv"
+    plans: "./analytic/synthetic/synth_spread0.6_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.6.yml"
+synth_spread0.7:
+    data: "./analytic/synthetic/synth_spread0.7.csv"
+    plans: "./analytic/synthetic/synth_spread0.7_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.7.yml"
+synth_spread0.8:
+    data: "./analytic/synthetic/synth_spread0.8.csv"
+    plans: "./analytic/synthetic/synth_spread0.8_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.8.yml"
+synth_spread0.9:
+    data: "./analytic/synthetic/synth_spread0.9.csv"
+    plans: "./analytic/synthetic/synth_spread0.9_plan_embeds.csv"
+    config: "./config/datasets/synth_spread0.9.yml"
+synth_spread1.0:
+    data: "./analytic/synthetic/synth_spread1.0.csv"
+    plans: "./analytic/synthetic/synth_spread1.0_plan_embeds.csv"
+    config: "./config/datasets/synth_spread1.0.yml"
+medicare_ffs:
+    raw: ""
+    data: ""
+    plans: ""

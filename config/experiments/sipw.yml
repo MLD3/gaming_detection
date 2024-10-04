@@ -1,0 +1,26 @@
+name: "slearner_onehot"
+dataset:
+    name: "synth_uniform"
+    cf_prefix: "d_"
+model:
+    learner: "s"
+    encoding_strategy: "onehot"
+    outcome_model: "pw-nn"
+    module_class: "BaseNN"
+    optimizer: "SGD"
+    kwargs:
+        max_epochs: 1000
+        optimizer__weight_decay: 0.001
+        lr: 0.01
+        module__input_size: 21
+    seed: 42
+    propensity_model:
+        model: "nn"
+        kwargs:
+            max_epochs: 400
+            optimizer__weight_decay: 0.001
+            lr: 0.001
+            module__input_size: 3
+split:
+    seed: 42
+    size: 0.3

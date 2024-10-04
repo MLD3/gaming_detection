@@ -1,0 +1,16 @@
+name: "od_dif"
+dataset:
+    name: "synth_uniform"
+    cf_prefix: "d_"
+model:
+    algorithm: "dif"
+    kwargs:
+        hidden_neurons: # consistent with BaseNN
+            - 300
+            - 300
+            - 300
+        hidden_activation: "relu"
+        batch_size: 128 # consistent with skorch
+split:
+    seed: 42
+    size: 0.3

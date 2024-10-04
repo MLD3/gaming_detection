@@ -1,0 +1,27 @@
+name: "slearner_onehot"
+dataset:
+    name: "medicare_ffs"
+model:
+    learner: "s"
+    encoding_strategy: "onehot"
+    outcome_model: "pw-nn"
+    module_class: "BaseNN"
+    optimizer: "SGD"
+    kwargs:
+        max_epochs: 1000
+        optimizer__weight_decay: 0.001
+        lr: 0.01
+        module__input_size: 147 # 97 feats + 50
+        batch_size: 2048
+    seed: 42
+    propensity_model:
+        model: "nn"
+        kwargs:
+            max_epochs: 1000
+            optimizer__weight_decay: 0.001
+            lr: 0.01
+            module__input_size: 98 # 97 + t indicator
+            batch_size: 2048
+split:
+    seed: 42
+    size: 0.3

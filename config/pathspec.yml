@@ -1,0 +1,26 @@
+2018: # paths are redacted, but the paths listed here are used as inputs to generate the FFS cohort
+    sas7bdat:    
+        dme: ""
+        hha: ""
+        medpar: ""
+        op: ""
+        ptb: ""
+    csv:
+        dme: ""
+        hha: ""
+        medpar: ""
+        op: ""
+        ptb: ""
+2019:
+    sas7bdat:    
+        dme: ""
+        hha: ""
+        medpar: ""
+        op: ""
+        ptb: ""
+    csv:
+        dme: ""
+        hha: ""
+        medpar: ""
+        op: ""
+        ptb: ""

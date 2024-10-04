@@ -1,0 +1,14 @@
+covariate_cols:
+    - "AGE_AT_END_REF_YR"
+    - "total_hcc_count"
+dummy_covariates:
+    - "BENE_RACE_CD"
+    - "SEX_IDENT_CD"
+outcome_col: "HCC19_19"
+treatment_col: "STATE_NAME_STR"
+other_cols:
+    - "BENE_ID"
+    - "STATE_NAME_STR"
+covariate_regexp:
+    - "HCC\\d+_18"
+treatment_filter: True

@@ -1,0 +1,17 @@
+name: "psm"
+dataset:
+    name: "synth_uniform"
+    cf_prefix: "d_"
+model:
+    learner: "psm"
+    outcome_model: "nn"
+    encoding_strategy: "onehot"
+    seed: 42
+    propensity_model:
+        model: "rf"
+        binary: True
+        kwargs:
+            random_state: 0
+split:
+    seed: 42
+    size: 0.3

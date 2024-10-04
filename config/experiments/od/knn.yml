@@ -1,0 +1,9 @@
+name: "od_knn"
+dataset:
+    name: "synth_uniform"
+    cf_prefix: "d_"
+model:
+    algorithm: "knn"
+split:
+    seed: 42
+    size: 0.3

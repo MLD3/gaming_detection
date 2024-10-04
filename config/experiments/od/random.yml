@@ -1,0 +1,9 @@
+name: "random"
+dataset:
+    name: "synth_uniform"
+    cf_prefix: "d_"
+model:
+    algorithm: "random"
+split:
+    seed: 42
+    size: 0.3
